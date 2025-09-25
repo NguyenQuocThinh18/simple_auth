@@ -69,14 +69,3 @@ POSTMAN sẽ tự động gửi cookie nếu đã đăng nhập thành công.
 - **POST** `http://localhost:3001/logout`
 ![alt text](public/images/image11.png)
 ---
-
-## Lưu ý
-
-- Để xem cookie trong POSTMAN, sau khi gửi request đăng nhập, nhấn vào biểu tượng **Cookies** ở góc phải của cửa sổ POSTMAN để kiểm tra cookie đã nhận.
-- Cookie sẽ được gửi tự động trong các request tiếp theo nếu bạn không xóa hoặc thay đổi nó.
-
----
-
-## File mã nguồn
-
-Xem file `cookie_auth.js` để biết chi tiết cách triển khai.
